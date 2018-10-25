@@ -6,7 +6,7 @@ Maurits Jansen . 10754024
 Here is a link to the slides of our presentation
 [link slides]
 
-### 1. Search as we know it from Google. Give a result page (SERP), with links to the documents and some description of each hit
+## 1. Search as we know it from Google. Give a result page (SERP), with links to the documents and some description of each hit
 https://github.com/mauritsjansen95/zoekmachines/wiki/1.-Easy-SERP
 
 ### 2. Advanced search. Let a user be able to search in several fields, also in several fields simulteanously. Queries like "return articles with a title about XXX and which are about YYY in the period ZZZ" should be possible
