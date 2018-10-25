@@ -1,8 +1,8 @@
-## Tom Otten , 10689370 <br/>
-## Sander Kohnstamm , 10715363 <br/>
-## Jelle Stoffels , 10803130 <br/>
-## Maurits Jansen , 10754024 <br/>
-## Leonie Dubois , 10381791
+### Tom Otten , 10689370 <br/>
+### Sander Kohnstamm , 10715363 <br/>
+### Jelle Stoffels , 10803130 <br/>
+### Maurits Jansen , 10754024 <br/>
+### Leonie Dubois , 10381791
 
 Here is a link to the slides of our presentation <br/>
 [link slides]
