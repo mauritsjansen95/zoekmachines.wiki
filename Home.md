@@ -5,8 +5,7 @@
 ### Leonie du Bois , 10381791
 
 Here is a link to the slides of our presentation <br/>
-https://docs.google.com/presentation/d/1k9_Y_stdJ_tnaAd7A-rpYRgwBVL4zlRVCthAo1MXqTY/edit#slide=id.gc6f59039d_0_10
-
+https://docs.google.com/presentation/d/1k9_Y_stdJ_tnaAd7A-rpYRgwBVL4zlRVCthAo1MXqTY/edit?usp=sharing
 ### 1. Search as we know it from Google. Give a result page (SERP), with links to the documents and some description of each hit
 https://github.com/mauritsjansen95/zoekmachines/wiki/1.-Easy-SERP
 
